@@ -11,6 +11,7 @@
             <TextBlock x:Name="name_block" Text=""/>
             <TextBlock x:Name="book_block" Text=""/>
             <Button Content="Выйти" Click="Button_Click"/>
+            <Button Content="Обновить" Click="Button_Click_1"/>
         </StackPanel>
     </Grid>
 </Window>

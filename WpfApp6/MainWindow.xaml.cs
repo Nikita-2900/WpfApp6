@@ -29,12 +29,6 @@ namespace WpfApp6
             users.Add(new Client("Клиент3", "client3", "aaa3"));
             users.Add(new Client("Клиент4", "client4", "aaa4"));
             users.Add(new Client("Клиент5", "client5", "aaa5"));
-            Department d = new Department("Магазин1", "Адрес1");
-            d.books.Add(new Book("Книга1", "Описание1", "Автор1", "Описание1"));
-            d.books.Add(new Book("Книга2", "Описание2", "Автор2", "Описание2"));
-            d.books.Add(new Book("Книга3", "Описание3", "Автор3", "Описание3"));
-            d.books.Add(new Book("Книга4", "Описание4", "Автор4", "Описание4"));
-            d.books.Add(new Book("Книга5", "Описание5", "Автор5", "Описание5"));
             
             //foreach ( Book book in d.books )
             //{

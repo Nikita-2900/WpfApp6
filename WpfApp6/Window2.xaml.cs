@@ -24,15 +24,9 @@ namespace WpfApp6
         public Window2(Client cl)
         {
             InitializeComponent();
-            Department d = new Department("Магазин1", "Адрес1");
-            d.books.Add(new Book("Книга1", "Описание1", "Автор1", "Описание1"));
-            d.books.Add(new Book("Книга2", "Описание2", "Автор2", "Описание2"));
-            d.books.Add(new Book("Книга3", "Описание3", "Автор3", "Описание3"));
-            d.books.Add(new Book("Книга4", "Описание4", "Автор4", "Описание4"));
-            d.books.Add(new Book("Книга5", "Описание5", "Автор5", "Описание5"));
             _client = cl;
             name_block.Text = _client.Name;
-            foreach (Book book in d.books)
+            foreach (Book book in BookList.GetAll())
             {
                 book_block.Text += $"{book.Title}\n";
             }
@@ -41,6 +35,15 @@ namespace WpfApp6
         private void Button_Click(object sender, RoutedEventArgs e)
         {
             _client.LogOut();
+        }
+
+        private void Button_Click_1(object sender, RoutedEventArgs e)
+        {
+            book_block.Text = "";
+            foreach (Book book in BookList.GetAll())
+            {
+                book_block.Text += $"{book.Title}\n";
+            }
         }
     }
 }

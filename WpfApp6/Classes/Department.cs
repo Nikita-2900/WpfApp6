@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace WpfApp6.Classes
 {
-    internal class Department
+    public class Department
     {
         public string Name { get; set; }
         public string Addres { get; set; }

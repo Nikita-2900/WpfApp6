@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace WpfApp6.Classes
 {
-    internal class Book
+    public class Book
     {
         public string Title {get; private set;}
         public string Description {get; private set;}

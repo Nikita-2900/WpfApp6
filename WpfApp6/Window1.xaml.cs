@@ -24,23 +24,33 @@ namespace WpfApp6
         public Window1(Employer emp)
         {
             InitializeComponent();
-            Department d = new Department("Магазин1", "Адрес1");
-            d.books.Add(new Book("Книга1", "Описание1", "Автор1", "Описание1"));
-            d.books.Add(new Book("Книга2", "Описание2", "Автор2", "Описание2"));
-            d.books.Add(new Book("Книга3", "Описание3", "Автор3", "Описание3"));
-            d.books.Add(new Book("Книга4", "Описание4", "Автор4", "Описание4"));
-            d.books.Add(new Book("Книга5", "Описание5", "Автор5", "Описание5"));
             _employer = emp;
             name_block.Text = _employer.Name;
-            foreach (Book book in d.books)
+            foreach (Book book in BookList.GetAll())
             {
                 book_block.Text += $"{book.Title} | {book.Description}  | {book.Author}  | {book.ImageBook}\n";
             }
         }
         private void Button_Click(object sender, RoutedEventArgs e)
         {
+
+
+
             _employer.LogOut();
         }
 
+        private void Button_Click_1(object sender, RoutedEventArgs e)
+        {
+            new Window3(_employer).Show();
+        }
+
+        private void Button_Click_2(object sender, RoutedEventArgs e)
+        {
+            book_block.Text = "";
+            foreach (Book book in BookList.GetAll())
+            {
+                book_block.Text += $"{book.Title} | {book.Description}  | {book.Author}  | {book.ImageBook}\n";
+            }
+        }
     }
 }

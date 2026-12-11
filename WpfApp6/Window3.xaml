@@ -1,0 +1,39 @@
+﻿<Window x:Class="WpfApp6.Window3"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp6"
+        mc:Ignorable="d"
+        Title="Window3" Height="450" Width="800">
+    <Grid>
+        <StackPanel>
+            <TextBlock Text="Окно Редактирования"/>
+            <TextBlock Text="Введите название"/>
+            <TextBox x:Name="Title_Box"/>
+            <TextBlock Text="Введите описание"/>
+            <TextBox x:Name="Description_Box"/>
+            <TextBlock Text="Введите автора"/>
+            <TextBox x:Name="Author_Box"/>
+            <TextBlock Text="Введите картинку"/>
+            <TextBox x:Name="ImageBook_Box"/>
+            <Button Content="Добавить книгу" Click="Button_Click"/>
+            <TextBlock x:Name="Console_Block"/>
+            <Button Content="Вернуться обратно" Click="Button_Click_1"/>
+            <TextBlock Text="Введите название"/>
+            <TextBox x:Name="Title2_Box"/>
+            <Button Content="Удалить книгу" Click="Button_Click_2"/>
+            <TextBlock Text="Введите название"/>
+            <TextBox x:Name="Title3_1_Box"/>
+            <TextBlock Text="Введите новое название"/>
+            <TextBox x:Name="Title3_Box"/>
+            <TextBlock Text="Введите новое описание"/>
+            <TextBox x:Name="Description3_Box"/>
+            <TextBlock Text="Введите нового автора"/>
+            <TextBox x:Name="Author3_Box"/>
+            <TextBlock Text="Введите новую картинку"/>
+            <TextBox x:Name="ImageBook3_Box"/>
+            <Button Content="Изменить книгу" Click="Button_Click_3"/>
+        </StackPanel>
+    </Grid>
+</Window>
