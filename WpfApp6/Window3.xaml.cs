@@ -35,7 +35,7 @@ namespace WpfApp6
             }
             else
             {
-                BookList.AddBook(Title_Box.Text, Description_Box.Text, Author_Box.Text, ImageBook_Box.Text);
+                BookFile.AddBook(Title_Box.Text, Description_Box.Text, Author_Box.Text, ImageBook_Box.Text);
                 Console_Block.Text = "Книга добавлена";
             }
         }
@@ -91,6 +91,11 @@ namespace WpfApp6
             {
                 Console_Block.Text = "Книга не найдена";
             }
+        }
+
+        private void Button_Click_4(object sender, RoutedEventArgs e)
+        {
+            BookFile.Save();
         }
     }
 }

@@ -12,11 +12,7 @@ namespace WpfApp6.Classes
 
         static BookList()
         {
-            d.books.Add(new Book("Книга1", "Описание1", "Автор1", "Описание1"));
-            d.books.Add(new Book("Книга2", "Описание2", "Автор2", "Описание2"));
-            d.books.Add(new Book("Книга3", "Описание3", "Автор3", "Описание3"));
-            d.books.Add(new Book("Книга4", "Описание4", "Автор4", "Описание4"));
-            d.books.Add(new Book("Книга5", "Описание5", "Автор5", "Описание5"));
+            BookFile.Load();
         }
         public static void AddBook(string title, string description, string author, string imageBook)
         {
@@ -47,6 +43,10 @@ namespace WpfApp6.Classes
                     return;
                 }
             }
+        }
+        public static void ClearAll()
+        {
+            d.books.Clear();
         }
     }
 }

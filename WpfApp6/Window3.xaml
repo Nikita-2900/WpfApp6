@@ -9,6 +9,7 @@
     <Grid>
         <StackPanel>
             <TextBlock Text="Окно Редактирования"/>
+            <Button Content="Сохранить изменения" Click="Button_Click_4"/>
             <TextBlock Text="Введите название"/>
             <TextBox x:Name="Title_Box"/>
             <TextBlock Text="Введите описание"/>

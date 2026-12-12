@@ -54,7 +54,7 @@ namespace WpfApp6
             {
                 error_box.Text = $"Неверный логин или пароль";
             }
-            else
+            else if (err != 1)
             {
                 error_box.Text = "Что-то пошло не так";
             }
