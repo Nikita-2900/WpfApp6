@@ -45,5 +45,39 @@ namespace WpfApp6
                 book_block.Text += $"{book.Title}\n";
             }
         }
+
+        private void Button_Click_2(object sender, RoutedEventArgs e)
+        {
+            int err = 0;
+            string log = _client.Login;
+            string pass = oldP.Text;
+            foreach (User user in UserFile.users)
+            {
+                if (user.Login == log && user.Password == pass)
+                {
+                    err = 1;
+                    if (newP.Text == "")
+                    {
+                        err_block.Text = "Введите новый пароль";
+                        break;
+                    }
+                    else
+                    {
+                        UserFile.EditPassword(_client.Login, newP.Text);
+                        UserFile.Save();
+                        err_block.Text = "Пароль изменен";
+                        break;
+                    }
+                }
+            }
+            if (err == 0)
+            {
+                err_block.Text = $"Неверный пароль";
+            }
+            else if (err != 1)
+            {
+                err_block.Text = "Что-то пошло не так";
+            }
+        }
     }
 }

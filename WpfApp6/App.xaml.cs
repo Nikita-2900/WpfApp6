@@ -9,6 +9,11 @@ namespace WpfApp6
     /// </summary>
     public partial class App : Application
     {
+        protected override void OnStartup(StartupEventArgs e)
+        {
+            base.OnStartup(e);
+            UserFile.Load(); // Сработает ровно 1 раз при запуске программы
+        }
     }
 
 }

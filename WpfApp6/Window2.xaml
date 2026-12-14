@@ -12,6 +12,13 @@
             <TextBlock x:Name="book_block" Text=""/>
             <Button Content="Выйти" Click="Button_Click"/>
             <Button Content="Обновить" Click="Button_Click_1"/>
+            <TextBlock  Text="Если хотите изменить пароль:"/>
+            <TextBlock  Text="Введите пароль"/>
+            <TextBox x:Name="oldP"/>
+            <TextBlock  Text="Введите новый пароль"/>
+            <TextBox x:Name="newP"/>
+            <Button Content="Изменить пароль" Click="Button_Click_2"/>
+            <TextBlock x:Name="err_block" Text=""/>
         </StackPanel>
     </Grid>
 </Window>

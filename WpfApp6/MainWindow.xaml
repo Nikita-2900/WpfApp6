@@ -13,6 +13,7 @@
             <TextBlock Text="Введите пароль" HorizontalAlignment="Center"/>
             <TextBox x:Name="password_box" HorizontalContentAlignment="Center"/>
             <Button Content="Вход" Click="Button_Click"/>
+            <Button Content="Регистрация" Click="Button_Click_1"/>
             <TextBlock Text="" x:Name="error_box"/>
         </StackPanel>
     </Grid>

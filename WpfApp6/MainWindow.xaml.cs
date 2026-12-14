@@ -17,19 +17,9 @@ namespace WpfApp6
     /// </summary>
     public partial class MainWindow : Window
     {
-        List<User> users = new List<User>();
         public MainWindow()
         {
             InitializeComponent();
-            users.Add(new Employer("Сотрудник1", "admin1", "bbb1"));
-            users.Add(new Employer("Сотрудник2", "admin2", "bbb2"));
-            users.Add(new Employer("Сотрудник3", "admin3", "bbb3"));
-            users.Add(new Client("Клиент1", "client1", "aaa1"));
-            users.Add(new Client("Клиент2", "client2", "aaa2"));
-            users.Add(new Client("Клиент3", "client3", "aaa3"));
-            users.Add(new Client("Клиент4", "client4", "aaa4"));
-            users.Add(new Client("Клиент5", "client5", "aaa5"));
-            
             //foreach ( Book book in d.books )
             //{
             //    Console.WriteLine(book.Title);
@@ -41,7 +31,7 @@ namespace WpfApp6
             int err = 0;
             string log = login_box.Text;
             string pass = password_box.Text;
-            foreach(User user in users) 
+            foreach(User user in UserFile.users) 
             { 
                 if (user.Login == log && user.Password == pass)
                 {
@@ -59,6 +49,11 @@ namespace WpfApp6
                 error_box.Text = "Что-то пошло не так";
             }
 
+        }
+
+        private void Button_Click_1(object sender, RoutedEventArgs e)
+        {
+            new Window4().Show();
         }
     }
 }
