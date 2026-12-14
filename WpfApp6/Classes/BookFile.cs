@@ -46,6 +46,46 @@ namespace WpfApp6.Classes
             BookList.ClearAll();
             BookFile.ReadAdd();
         }
+        public static void EditBook(string oldtitle, string title, string description, string author, string imageBook)
+        {
+            string[] lines = File.ReadAllLines(path);
+            for (int i = 0; i < lines.Length; i++)
+            {
+                string[] user = lines[i].Split("|", StringSplitOptions.TrimEntries);
+                if (user[0] == oldtitle)
+                {
+                    lines[i] = $"{title} | {description}  | {author}  | {imageBook}";
+                }
+            }
+            File.WriteAllText(path, string.Empty);
+            foreach (string line2 in lines)
+            {
+                File.AppendAllText(path, $"{line2}\n");
+            }
+
+
+        }
+        public static void DeleteBook(string title)
+        {
+            string[] lines = File.ReadAllLines(path);
+            for (int i = 0; i < lines.Length; i++)
+            {
+                string[] user = lines[i].Split("|", StringSplitOptions.TrimEntries);
+                if (user[0] == title)
+                {
+                    lines[i] = "";
+                }
+            }
+            File.WriteAllText(path, string.Empty);
+            foreach (string line2 in lines)
+            {
+                if (line2 != "")
+                {
+                    File.AppendAllText(path, $"{line2}\n");
+                }
+            }
+
+        }
         static BookFile()
         {
 

@@ -56,7 +56,7 @@ namespace WpfApp6
             }
             if (x)
             {
-                BookList.RemoveByTitle(Title2_Box.Text);
+                BookFile.DeleteBook(Title2_Box.Text);
                 Console_Block.Text = "Книга удалена";
             }
             else
@@ -83,7 +83,7 @@ namespace WpfApp6
                 }
                 else
                 {
-                    BookList.EditByTitle(Title3_1_Box.Text, Title3_Box.Text, Description3_Box.Text, Author3_Box.Text, ImageBook3_Box.Text);
+                    BookFile.EditBook(Title3_1_Box.Text, Title3_Box.Text, Description3_Box.Text, Author3_Box.Text, ImageBook3_Box.Text);
                     Console_Block.Text = "Книга изменена";
                 }
             }
